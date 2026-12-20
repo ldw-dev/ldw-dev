@@ -6,8 +6,8 @@ AI를 도구로 삼아 필요한 것을 직접 만들어 보는 학생입니다.
 
 | 프로젝트 | 한 줄 소개 | 쓴 기술 |
 |---|---|---|
-| [dori](https://github.com/ldw10-sht/dori) | 카메라 AI가 페트병에 라벨이 있는지 판별하면, 서보 모터와 리니어 모터가 병을 나누는 분리 장치 | XIAO ESP32S3, Raspberry Pi Pico WH, Edge Impulse, MicroPython, Arduino |
-| [claude-skills-ko](https://github.com/ldw10-sht/claude-skills-ko) | 직접 만든 Claude Code 스킬·모드와 ECC 스킬 15개의 한국어 번역본 | Claude Code, Markdown |
+| [dori](https://github.com/ldw-dev/dori) | 카메라 AI가 페트병에 라벨이 있는지 판별하면, 서보 모터와 리니어 모터가 병을 나누는 분리 장치 | XIAO ESP32S3, Raspberry Pi Pico WH, Edge Impulse, MicroPython, Arduino |
+| [claude-skills-ko](https://github.com/ldw-dev/claude-skills-ko) | 직접 만든 Claude Code 스킬·모드와 ECC 스킬 15개의 한국어 번역본 | Claude Code, Markdown |
 
 ## dori를 만들며 배운 것
 
